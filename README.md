@@ -1,10 +1,6 @@
-# Özet — Ses & Video Özetleyici
+# Ses & Video Özetleyici
 
 Ses dosyaları, video dosyaları ve YouTube videolarını Google Gemini ile özetleyen modern web uygulaması.
-
-![Önizleme](docs/screenshot.png)
-
-> Ekran görüntüsü: Uygulamayı çalıştırdıktan sonra `docs/screenshot.png` dosyasını ekleyebilirsiniz.
 
 ## Özellikler
 
