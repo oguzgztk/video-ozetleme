@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Backend
+backend/.env
+backend/**/__pycache__/
+backend/.media_cache/
+upload_*
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# Legacy / temp media
+legacy/temp_audio.*
+temp_audio.*
+*.mp3
+*.m4a
+*.wav
+*.wma
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets & local config (never commit)
+.env
+.env.*
+!.env.example
+!**/.env.example
+!**/.env.local.example
+**/.env.local
+backend/.env
+frontend/.env.local
+
+# Virtualenvs (may contain paths; never commit)
+**/.venv/
+.venv/
